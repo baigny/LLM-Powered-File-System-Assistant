@@ -7,6 +7,8 @@ import ollama
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from backend import fs_tools
 
+import utils.transport
+import utils.session
 TOOLS = [
     {
         "type": "function",
